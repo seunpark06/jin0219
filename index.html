@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0B0E16" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="LOVE PORTAL" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>LOVE PORTAL</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <noscript><p style="padding:24px;color:#fff">LOVE PORTAL은 JavaScript가 필요합니다.</p></noscript>
+
+  <!-- 앱 루트: 로그인 화면 또는 포탈 셸이 렌더링됩니다 -->
+  <div id="app"></div>
+
+  <!-- 공용 레이어 -->
+  <div id="modal-root"></div>
+  <div id="toast-root" aria-live="polite" aria-atomic="false"></div>
+
+  <!-- 순서 중요: content(문구) → icons → core → pages → app -->
+  <script src="assets/js/content.js"></script>
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/pages/login.js"></script>
+  <script src="assets/js/pages/dashboard.js"></script>
+  <script src="assets/js/pages/agreement.js"></script>
+  <script src="assets/js/pages/benefits.js"></script>
+  <script src="assets/js/pages/support.js"></script>
+  <script src="assets/js/pages/releases.js"></script>
+  <script src="assets/js/pages/developer.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
